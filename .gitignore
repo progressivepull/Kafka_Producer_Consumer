@@ -1,5 +1,6 @@
 
-.settings/org.eclipse.jdt.core.prefs
+.settings/*
 .classpath
-.settings/org.eclipse.m2e.core.prefs
+.settings/*
 .project
+target/classes/*
